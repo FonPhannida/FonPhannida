@@ -7,7 +7,7 @@ I'm Fon Phannida, a test engineer with a passion for testing and interested in i
 
 📫 **About Me**
 <br>💕 I’m currently working as a **Test Engineer** with expertise in Automation Testing.
-<br>💧 I love learning new things. (though I can be a bit lazy at times 🤔)
+<br>💧 I love learning new things.
 <br>🧩 Playing Sudoku is my favorite hobby.
 
 💻 **Skills**
